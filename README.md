@@ -48,7 +48,9 @@ Each morning I open the Fitbit app, read the sleep start time, wake time and tim
 
 ## Photos of me collecting the data
 
-I still need to add my own photos here. I will add photos of me checking the Fitbit app and entering the values into the CSV. The chart images below are analysis results, not collection photos.
+This is the Fitbit sleep screen I check in the morning before entering the sleep values into my CSV. It shows 3 hours 15 minutes of sleep, which is recorded as 3.3 hours in the data.
+
+![Fitbit sleep screen used to collect the sleep duration](DataImages/fitbit-sleep-screen.png)
 
 ## Analysis and menu
 
@@ -85,11 +87,11 @@ It did in this small sample. Sleep and mood had a correlation of **0.83**. Night
 
 ### Are work days different from non-work days?
 
-On the 15 work days, average sleep was **5.91 hours** and average mood was **3.53**. On the five non-work days, average sleep was **7.50 hours** and average mood was **4.20**.
+On the 15 work days, average sleep was **5.90 hours** and average mood was **3.53**. On the five non-work days, average sleep was **7.50 hours** and average mood was **4.20**.
 
 ### Does caffeine after noon make a difference?
 
-Afternoon caffeine was recorded on eight days. Those days averaged **4.54 hours** of sleep and mood **2.75**, compared with **7.48 hours** and **4.33** on the 12 days without afternoon caffeine. All six nights with less than five hours of sleep also had afternoon caffeine recorded.
+Afternoon caffeine was recorded on eight days. Those days averaged **4.53 hours** of sleep and mood **2.75**, compared with **7.48 hours** and **4.33** on the 12 days without afternoon caffeine. All six nights with less than five hours of sleep also had afternoon caffeine recorded.
 
 These results only describe this small self-collected sample. They do not prove that work or caffeine caused the changes. For example, work days may also have earlier wake times or other pressures.
 

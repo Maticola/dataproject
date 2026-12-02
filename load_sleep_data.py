@@ -13,7 +13,7 @@ import csv
 import re
 import sqlite3
 from datetime import datetime
-from decimal import Decimal, InvalidOperation
+from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from pathlib import Path
 
 
@@ -51,7 +51,7 @@ def elapsed_hours(bedtime: str, wake_time: str) -> Decimal:
     minutes = (end - start).total_seconds() / 60
     if minutes <= 0:
         minutes += 24 * 60
-    return Decimal(str(minutes / 60)).quantize(Decimal("0.1"))
+    return Decimal(str(minutes / 60)).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP)
 
 
 def validate_row(row: dict[str, str | None]) -> tuple[dict[str, object] | None, list[str]]:
